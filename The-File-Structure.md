@@ -12,11 +12,11 @@ Below is a sample of 'sites.json':
 
     {
        "www.foo.com" : {"caCode": "index",
-				  "title": "The Official Website of XXX",
-				  "validFrom": "",
-				  "validTo":"",
-				  "locale": "en",
-				  "home": "/index"
+                                  "title": "The Official Website of XXX",
+                                  "validFrom": "",
+                                  "validTo":"",
+                                  "locale": "en",
+                                  "home": "/index"
 		       }
     }
 
@@ -31,7 +31,7 @@ The 'themes' directory would look something like the following:
       +-- ...
       +-- [shared]
 
-Every website hosted on coServ will have a sub-directory under the 'themes' directory. The 'shared' directory is not for a particular website. It contains design files of 'blocks' which can be used by all websites. 
+Every website hosted on coServ will have a sub-directory under the 'themes' directory. The sub-directory name should match the one specified in the sites.json file. The 'shared' directory is not for a particular website. It contains design files of 'blocks' which can be used by all websites. 
 
 #### Website Directories
 Now it's time to look at the website directories under the 'themes' directory. Below is a simplified diagram showing what are inside a website directory:
@@ -52,3 +52,6 @@ The 'blocks' directory contains design files for every block used in a website. 
 The 'layout' directory contains the page layout design files. There will be at least a 'default' subdirectory below it, because every website should at least have a layout scheme and that is named as the 'default'. It's possible (and quite common) to have multiple layout schemes for a website, and each layout scheme should have its own directory under the 'layout' directory.
 
 The 'layoutMap.json' file describes what page layout will be applied for each page, and finally the 'siteURI.json' file describes all the valid web addresses of a website.
+
+### The 'cont' Directory
+Structures of the 'cont' directory is similar to the 'themes' directory. It also consists of a 'shared' directory and dedicated directories for each website. 
