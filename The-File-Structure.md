@@ -24,8 +24,16 @@ Now it's time to look at the website directories under the 'themes' directory. B
     themes
       +-- [site_A]
         +-- [blocks]
+          +-- [modules]
+          +-- [views]
         +-- [layout]
+          +-- [default]
+          +-- [more_layout]
         +-- layoutMap.json
         +-- siteURI.json
 
-The 'blocks' directory contains design files for every block used in a website. The 'layout' directory contains the page layout design files. The 'layoutMap.json' file describes what page layout will be applied for each page, and finally the 'siteURI.json' file describes all the valid web addresses of a website.
+The 'blocks' directory contains design files for every block used in a website. The so-called 'design files' are node.js modules which implements the model part of a block, and a bundle of HTML, CSS, Javascript, and other files to make up the view and controller of a block. They are store in the 'modules' and 'views' directories respectively.
+
+The 'layout' directory contains the page layout design files. There will be at least a 'default' subdirectory below it, because every website should at least have a layout scheme and that is named as the 'default'. It's possible (and quite common) to have multiple layout schemes for a website, and each layout scheme should have its own directory under the 'layout' directory.
+
+The 'layoutMap.json' file describes what page layout will be applied for each page, and finally the 'siteURI.json' file describes all the valid web addresses of a website.
