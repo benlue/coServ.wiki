@@ -27,3 +27,5 @@ You can create a page layout which is made of regions. In each region, you can t
     | | n |  |                       | |
     | +---+  +-----------------------+ |
     +----------------------------------+
+
+Assuming you have two blocks 'news/list' and 'news/view'. The 'news/list' block can retrieve the latest news and display them as a nice-looking list. The 'news/view' block will display a news item. Using the page layout shown above, you can assign the 'news/list' block to the left region and the 'news/view' block to the main region.  
