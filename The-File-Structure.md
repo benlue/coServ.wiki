@@ -7,6 +7,21 @@ A single coServ server can host multiple websites, and files of websites are all
 
 Static contents such as images, commonly used Javascript libraries and css files are stored in the 'cont' directory. The 'themes' directory contains web design files for each website, and the 'sites.json' file carries some basic information about every website hosted on a coServ server.
 
+### The 'sites.json' File
+Below is a sample of 'sites.json':
+
+    {
+       "www.foo.com" : {"caCode": "index",
+				  "title": "The Official Website of XXX",
+				  "validFrom": "",
+				  "validTo":"",
+				  "locale": "en",
+				  "home": "/index"
+		       }
+    }
+
+For every website hosted on coServ, there is an entry in the 'sites.json' file. The 'caCode' will match to a directory under the 'themes' directory which we'll talk about later.
+
 ### The 'themes' Directory
 The 'themes' directory would look something like the following:
 
