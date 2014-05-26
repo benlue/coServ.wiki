@@ -39,9 +39,19 @@ Let's use the demo site bundled in the coServ distribution for example. Look for
 
     <body>
     	<div id="pgContainer">
-      		<div id="pgHead"><% region('./head'); %></div>
-          <div id="pgLeft"><% region('./left'); %></div>
-      		<div id="pgContent"><% block(); %></div>
-      		<div id="pgFooter"></div>
+      	    <div id="pgHead"><% region('./head'); %></div>
+      	    <div id="pgLeft"><% region('./left'); %></div>
+      	    <div id="pgContent"><% block(); %></div>
+      	    <div id="pgFooter"></div>
     	</div>
     </body>
+
+There are four regions (head, left, main and footer) in a page. The code:
+
+    <% region('./head'); %>
+
+It means a region with its definition located in the './head' directory will be included. Blocks are included in a similar way:
+
+    <% block(); %>
+
+Unlike the 'region' example, the above directive does not have any input parameter. If no input is specified, it will be default to the page URL.
