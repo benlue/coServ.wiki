@@ -85,4 +85,4 @@ You can call methods in a block controller from a block view (HTML) as the follo
 
     <a href="..." onclick="<%=ctrl%>.foo();">Hello There<a>
 
-More examples can be found in the example sites ('demoApp' and 'index') that come with the package. If you have read the "[The coServ file structure](https://github.com/coimotion/coServ/wiki/The-File-Structure)" page, you'll know where to find them.
+More examples can be found in the example sites ('demoApp' and 'index') that come with the package. If you have read the "[coServ file structure](https://github.com/coimotion/coServ/wiki/File-Structure)" page, you'll know where to find them.
