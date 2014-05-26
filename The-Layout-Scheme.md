@@ -57,7 +57,7 @@ It means a region with its definition located in the './head' directory (www/the
 Unlike the 'region' example, the above directive does not have any input parameter. If no input is specified, it will be default to the page URL.
 
 ### Defining Regions And Blocks
-Regions are no more than a HTML fragment. You can use a HTML file (required) and a CSS file (optional) to define a region. It's quite straight forward so does not need further explanation. Just to note that, both files are not really HTML or CSS files. They are templates (using the EJS syntax) so you have more design power when making regions.
+Regions are no more than a HTML fragment. You can use a HTML file (required) and a CSS file (optional) to define a region. It's quite straight forward so we won't explain no more. Just to note that, both files are not really HTML or CSS files. They are templates (using the EJS syntax) so you have more design power when making regions.
 
 Regions only have views, but blocks have also controllers and models. Therefore, defining a block required a few more files: HTML, CSS, Javascript, a include file and a language resource bundle. You can use up to 5 files to define a block, but in most cases you'd need just 2 or 3 of them.
 
@@ -84,3 +84,5 @@ coServ will wrap the Javascript code to an OO style, and the controller is given
 You can call methods in a block controller from a block view (HTML) as the following:
 
     <a href="..." onclick="<%=ctrl%>.foo();">Hello There<a>
+
+More examples can be found in the example sites ('demoApp' and 'index') that come with the package. If you have read the "[The coServ file structure](https://github.com/coimotion/coServ/wiki/The-File-Structure)" page, you'll know where to find them.
