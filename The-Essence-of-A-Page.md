@@ -1,0 +1,5 @@
+Here is a perspective of a web page: "A web page is a notable content denoted by a web address and decorated with auxiliary views on a page." Or we can put it in plain text: when we browse a page, besides the major contents we've expected we also get lots of additional information. This becomes obvious when a website also offer a mobile edition: with limited real estate, we have less distractions showing on a page.
+
+When we decompose a page, we can usually find regions/blocks in its makeup. Out of these regions and blocks, only one block contains the exact information of that page. All the others are just decorations, navigational information or advertisement. So if we put aside all those "secondary" contents, we'll find a page is just a block bundled with those "secondary" contents.
+
+coServ solidifies this concept. Every URL is the address to a "block". You can bundle any secondary contents to a block using regions and other blocks, and render all these nicely with page layouts. However, in essence a page is just a block with decorations. coServ adopts this approach and website design becomes much easier and fun.
