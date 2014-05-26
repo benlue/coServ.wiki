@@ -6,6 +6,6 @@ First and foremost, coServ is to make lives easier for web developers. That soun
 
 1. Decoupling contents from views. 
 2. Breaking up a whole page into smaller regions and blocks. 
-3. Using a backend service to store/retrieve page contents.
+3. Using a backend service to store/retrieve contents.
 
 That's exactly what coServ does.
