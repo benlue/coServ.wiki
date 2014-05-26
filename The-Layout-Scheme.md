@@ -31,3 +31,17 @@ You can create a page layout which is made of regions. In each region, you can t
 Assuming you have two blocks: 'news/list' and 'news/view'. The 'news/list' block can retrieve the latest news and display them as a nice-looking list. The 'news/view' block will display a news item. Using the page layout shown above, you can assign the 'news/list' block to the left region and the 'news/view' block to the main region, and you got a page.
 
 The good thing is the page layout can be used for other pages as well. You can put a blog list into the left region and the blog view in the main region, and you have a page for blog. Put a product list into the left region and the product view in the main region, and you have a product page. In other words, a page layout can be reused again and agin as long as you see it fits.
+
+The 're-use' game can be played on regions and blocks as well. In the following section, we'll show how that can be done.
+
+### Show Me Some Codes
+Let's use the demo site bundled in the coServ distribution for example. Look for its default page layout (www/themes/index/layout/default/page.html). This page.html file makes up the skeleton of every page in the demo site. Let's print out the body part of this page:
+
+    <body>
+    	<div id="pgContainer">
+      		<div id="pgHead"><% region('./head'); %></div>
+          <div id="pgLeft"><% region('./left'); %></div>
+      		<div id="pgContent"><% block(); %></div>
+      		<div id="pgFooter"></div>
+    	</div>
+    </body>
