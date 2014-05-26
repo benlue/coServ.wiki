@@ -50,8 +50,37 @@ There are four regions (head, left, main and footer) in a page. The code:
 
     <% region('./head'); %>
 
-It means a region with its definition located in the './head' directory will be included. Blocks are included in a similar way:
+It means a region with its definition located in the './head' directory (www/themes/index/layout/default/head) will be included. Blocks are included in a similar way:
 
     <% block(); %>
 
 Unlike the 'region' example, the above directive does not have any input parameter. If no input is specified, it will be default to the page URL.
+
+### Defining Regions And Blocks
+Regions are no more than a HTML fragment. You can use a HTML file (required) and a CSS file (optional) to define a region. It's quite straight forward so does not need further explanation. Just to note that, both files are not really HTML or CSS files. They are templates (using the EJS syntax) so you have more design power when making regions.
+
+Regions only have views, but blocks have also controllers and models. Therefore, defining a block required a few more files: HTML, CSS, Javascript, a include file and a language resource bundle. You can use up to 5 files to define a block, but in most cases you'd need just 2 or 3 of them.
+
+The HTML and CSS templates make up the 'view' of a block while the Javascript template implements the controller of a block. You can use a include file to include CSS and/or Javascript files which are not specified in the page layout (if you have already include CSS/Js files in the page layout, you DON'T have to include them here again). Below is an include file example:
+
+    http://netdna.bootstrapcdn.com/bootstrap/3.1.1/css/bootstrap.min.css
+    /shared/js/lib/jquery-1.10.2.min.js
+    http://netdna.bootstrapcdn.com/bootstrap/3.1.1/js/bootstrap.min.js
+    /shared/js/wFront.js
+
+coServ will wrap the Javascript code to an OO style, and the controller is given a name 'ctrl'. You can treat a block controller very much like a node.js module. Below is an example:
+
+    ctrl.startup = function()  {
+        // this function will be called when the block is loaded and rendered
+        // you can take the chance to initialize the block.
+    };
+
+    ctrl.foo = function()  {
+        // this is a customized function. You can make as many customized functions as you need.
+    };
+
+    // unlike node.js, exports is not needed here.
+
+You can call methods in a block controller from a block view (HTML) as the following:
+
+    <a href="..." onclick="<%=ctrl%>.foo();">Hello There<a>
