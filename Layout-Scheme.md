@@ -30,7 +30,7 @@ You can create a page layout which is made of regions. In each region, you can t
 
 Assuming you have two blocks: 'news/list' and 'news/view'. The 'news/list' block can retrieve the latest news and display them as a nice-looking list. The 'news/view' block will display a news item. Using the page layout shown above, you can assign the 'news/list' block to the left region and the 'news/view' block to the main region, and you got a page.
 
-The good thing is the page layout can be used for other pages as well. You can put a blog list into the left region and the blog view in the main region, and you have a page for blog. Put a product list into the left region and the product view in the main region, and you have a product page. In other words, a page layout can be reused again and agin as long as you see it fits.
+The good thing is the page layout can be used for other pages as well. You can put a blog list into the left region and the blog view in the main region, and you have a page for blog. Put a product list into the left region and the product view in the main region, and you have a product page. In other words, a page layout can be reused again and agin as long as you see it fit.
 
 The 're-use' game can be played on regions and blocks as well. In the following section, we'll show how that can be done.
 
@@ -57,7 +57,7 @@ It means a region with its definition located in the './head' directory (www/the
 Unlike the 'region' example, the above directive does not have any input parameter. If no input is specified, it will be default to the page URL.
 
 ### Defining Regions And Blocks
-Regions are no more than a HTML fragment. You can use a HTML file (required) and a CSS file (optional) to define a region. It's quite straight forward so we won't explain no more. Just to note that, both files are not really HTML or CSS files. They are templates (using the EJS syntax) so you have more design power when making regions.
+Regions are no more than a HTML fragment. You can use a HTML file (required) and a CSS file (optional) to define a region. It's quite straight forward so we will explain no more. Just to note that, both files are not really HTML or CSS files. They are templates (using the EJS syntax) so you have more design power when making regions.
 
 Regions only have views, but blocks have also controllers and models. Therefore, defining a block required a few more files: HTML, CSS, Javascript, a include file and a language resource bundle. You can use up to 5 files to define a block, but in most cases you'd need just 2 or 3 of them.
 
