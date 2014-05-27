@@ -20,7 +20,7 @@ Below is a sample of 'sites.json':
 		       }
     }
 
-For every website hosted on coServ, there is an entry in the 'sites.json' file. The 'caCode' will match to a directory under the 'themes' directory which we'll talk about later.
+For every website hosted on coServ, there is an entry in the 'sites.json' file. The key of every entry is the domain name of each website. coServ uses those key names to decide which incoming request goes to which website. The 'caCode' property will be matched to a directory under the 'themes' directory which we'll talk about later.
 
 ### The 'themes' Directory
 The 'themes' directory would look something like the following:
@@ -31,7 +31,7 @@ The 'themes' directory would look something like the following:
       +-- ...
       +-- [shared]
 
-Every website hosted on coServ will have a sub-directory under the 'themes' directory. The sub-directory name should match the one specified in the sites.json file. The 'shared' directory is not for a particular website. It contains design files of 'blocks' which can be used by all websites. 
+Every website hosted on coServ will have a sub-directory under the 'themes' directory. The sub-directory name should match the 'caCode' property specified in the sites.json file. The 'shared' directory is not for a particular website. It contains design files of 'blocks' which can be used by all websites. 
 
 #### Website Directories
 Now it's time to look at the website directories under the 'themes' directory. Below is a simplified diagram showing what are inside a website directory:
