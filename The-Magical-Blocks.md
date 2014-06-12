@@ -36,3 +36,9 @@ A block controller will not be very useful if it cannot be accessed from HTML. H
 
     <a href="..." onclick="<%=ctrl%>.doClick();">this is a link</a>
 
+Also due to the fact that there may be more than one block instance on the same page, it's better not to access DOM elements directly using getElementById() or jQuery. Instead, coServ provides a ctrl.sel('css selectors') method to get DOM elements within a block.
+
+### The Content Model
+A block can be a static one. In that case, it does not really need a content model. If a block will generate contents, there are two possible ways on coServ: getting contents from a local node module or from the COIMOTION API service. If contents are coming from COIMOTION, you just need to specify the API URL in the 'siteURI.json' file and do nothing more. coServ knows how to pull data from COIMOTION and the whole process can be transparent to you.
+
+If you want to build your own data model, you can write a node.js module to do that. In the block module, you can query DB of your choice (let it be mySQL, MongoDB or Redis) or pull data from other websites. You'll have the full power of node.js to do whatever you want to.
