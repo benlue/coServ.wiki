@@ -1,6 +1,6 @@
 ## Welcome to the coServ wiki!
 
-From simple websites with a few static pages to really complicated web applications which integrate multiple DB along with other web servers, all these can be done effectively using coServ. If you think express.js is getting bloated and want to spend more time on your own project instead of learning platforms, then coServ is your choice.
+From simple websites with a few static pages to really complicated web applications which integrate multiple DB along with other web servers, all these can be done effectively using coServ. If you want to spend more time on your own project rather than harnessing platforms (e.g. express.js), then coServ is your choice.
 
 The following is a simple guide to show you how to build a website on coServ.
 
