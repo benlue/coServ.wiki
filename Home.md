@@ -20,12 +20,12 @@ That will create a website code named 'hello', and assign the IP address '127.0.
 In your browser, enter the 'http://127.0.0.1:8080" address and you should see the home page of the 'hello' website.
 
 ### A Simple Test
-The home page does nothing but saying hello. We'll add something to it. First use whatever editor you prefer to open the 'www/themes/hello/blocks/views/index/index.html' file. Right now it only has one line of code, and we can add another to make it as the following:
+The home page does nothing but saying hello. We'll add something to it. First, use whatever editor you prefer to open the 'www/themes/hello/blocks/views/index/index.html' file. The file only has one line of code, and we can add another to make it look like the following:
 
     <h2>Hello World!</h2>
     <div>URL of this page is：<%=bi.uri%></div>
 
-Reload the page and you'll see the URL of the page is shown. Syntax of the template engine used on coServ is very similar to EJS (check [README](https://github.com/coimotion/coServ) for more info about the coServ template engine). You can try a few more experiments to get yourself familiar with coServ. When you have enough fun, you can proceed to know more about coServ.
+Reload the page and you'll see the URL of the page is shown. Syntax of the template engine used on coServ is very similar to EJS (check [README](https://github.com/coimotion/coServ) for more info about the coServ template engine). You can try a few more experiments to get yourself familiar with coServ. When you have enough fun, you can proceed.
 
 ### Add A Page
 We'll add a new page 'count' to our 'hello' website. The source code should be saved in the 'www/themes/hello/blocks/views/count' directory. We also need to add a entry to the 'www/themes/hello/siteURI.json' file so coServ would recognize this new page. To do this manually is a bit tedious, so coServ provides us some tools. You can use the following command to add a new page 'count' to the 'hello' website:
