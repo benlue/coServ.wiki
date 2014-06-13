@@ -45,4 +45,4 @@ Now we'll add some contents to the new page. Nothing fancy, just to print 1 ~ 10
 
 Enter the address '127.0.0.1:8080/count' on your browser too see the result.
 
-We've just built a simple website on coServ. You can check other articles and learn how to unleash the power of coServ.
+We've just built a simple website on coServ. You can check other wiki articles and learn how to unleash the power of coServ.
