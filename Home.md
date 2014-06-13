@@ -13,7 +13,7 @@ Once it's done, you'll find the 'node_module/coServ' directory. Change to that d
 
     > node cli/addSite.js hello
 
-That will create a website code named 'hello', and assign the IP address '127.0.0.1' to that website. Now you can start the coServ server and see what the website looks like. To start coServ:
+That will create a website code named 'hello', and assign the IP address '127.0.0.1' to that website. Now you can start the coServ server and see what the website looks like. To start coServ, run
 
     >  node coServ.js
 
