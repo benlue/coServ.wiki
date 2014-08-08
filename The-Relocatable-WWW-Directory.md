@@ -14,4 +14,4 @@ Obviously it's preferable to place the 'www' directory anywhere we want, and the
 	    "wwwPath": "/Users/john/websites/www"
     }
 
-That's it. It's that simple. Now you can move the 'www' directory to a place that makes most sense to you. If you have a really large collection of websites, you can even allocated a dedicated file system to store all the files in the 'www' directory and mount it to the coServ host. With the new feature, you can play with it to fit your needs.
+That's it. It's that simple. Now you can move the 'www' directory to a place that makes most sense to you. If you have a really large collection of websites, you can even allocate a dedicated file system to store all the files in the 'www' directory and mount it to the coServ host. With the new feature, you can play with it to best fit your needs.
