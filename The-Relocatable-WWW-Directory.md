@@ -1,4 +1,4 @@
-Remember all the design files and programs of websites (or web applications) hosted on coServ are stored in the 'www' directory inside the coServ installation? By grouping all website files in the same directory makes it easy to manage websites. It also has the benefits of not polluting the code base of coServ (and vice versa). Everything seems perfect except when you plan to upgrade coServ to a newer version.
+Remember all the design files and programs of websites (or web applications) hosted on coServ are stored in the 'www' directory inside the coServ installation? By grouping all website files in the same directory makes it easy to manage websites. It also has the benefits of not polluting the code base of coServ (and vice versa). Everything seems perfect except when you need to upgrade coServ to a newer version.
 
 When you upgrade to a newer release of coServ, it's very likely the existing web designs will be overwritten by the coServ package. Besides, putting web files under the coServ module is not really a great idea for production situations. Don't worry, with release 0.8.9, here comes a relief.
 
