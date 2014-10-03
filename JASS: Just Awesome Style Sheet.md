@@ -1,5 +1,5 @@
 ## SASS Is Awesome, but What If I'm Not A Ruby Guy
-Rails has been quite popular among web developers because of its many useful features. One of the many interesting features really appealing even to non-Ruby developers is the well known SASS language. SASS is especially useful when you have to deal with really large CSS setup.
+Rails has been quite popular among web developers because of its many useful features. One of the many interesting features appealing even to non-Ruby developers is the well known SASS language. SASS is especially useful when you have to deal with really large CSS setup.
 
 That said, SASS feels foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails as the web platform you'll have to use tools like Grunt to make this compiling thing easier.
 
@@ -11,7 +11,7 @@ So we're expired to implement a SASS like tool in node.js, but simply clone SASS
 * The tool has to be implemented in node.js and as light-weight as possible.
 * Can it be more flexible and powerful than SASS?
 
-Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties as a whole is not that different from a Javascript object. If we can use Javascript objects to manage CSS properties, we have a powerful tool to harness big CSS files. What is more, coServ has an unique feature to generate CSS files using an EJS-like template engine. By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS...
+Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties of a CSS rule is not that different from a Javascript object. If we can use Javascript objects to manage CSS properties, we have a powerful tool to harness big CSS files. What is more, **coServ** has an unique feature to generate CSS files using an EJS-like template engine. By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
 
 ## JASS vs SASS
 We'll use examples from the sass-lang web site and see how JASS can achieve the same thing (or maybe more).
@@ -27,3 +27,23 @@ Below is how variables are used in SASS:
       color: $primary-color
 
 In Jass, you can do it this way:
+
+    <%
+    var  fontStack = 'Helvetica, sans-serif',
+         primaryColor = '#333'; 
+    %>
+
+    body {
+      font: <%= fontStack %>;
+      color: <%= primaryColor %>;
+    }
+
+Except for Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially CSS. With the powerful Javascript a hand, we can rewrite the above example in a more intuitive way:
+
+    <% var  fontp = {font: 'Helvetica, sans-serif', color: '#333'}; %>
+
+    body {
+      <%= jass.p(fontp); %>
+    }
+
+jass.p() is a built-in function in coServ. The function can print out a Javascript object using the CSS format (instead of the JSON format).
