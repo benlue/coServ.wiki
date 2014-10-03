@@ -46,4 +46,4 @@ Except for Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially C
       <%= jass.p(fontp); %>
     }
 
-jass.p() is a built-in function in coServ. The function can print out a Javascript object using the CSS format (instead of the JSON format).
+jass.p() is a built-in function in coServ. The function can print out a Javascript object in the CSS format (instead of the JSON format).
