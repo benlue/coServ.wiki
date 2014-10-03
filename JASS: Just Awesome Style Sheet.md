@@ -4,11 +4,26 @@ Rails has been quite popular among web developers because of its many useful fea
 That said, SASS feels foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails as the web platform you'll have to use tools like Grunt to make this compiling thing easier.
 
 ## JASS To The Rescue
-The adaption rate of node.js has been fascinating, and within a few years since its debut we have almost every software features implemented as node.js modules. So it's a bit surprised to know the node.js garden does not have something like SASS.
+The adaption rate of node.js has been fascinating. Within a few years since node's debut, almost every software feature have been implemented in various node.js modules. It's a bit surprised to know the node.js garden does not have something like SASS yet.
 
-Certainly a SASS like CSS management tools is good for web developers, but simply clone SASs on node.js is not a very exciting idea. There are something can be done to make the SASS flavor tool more interesting:
-* Can the CSS syntax keep intact so we still have a command ground to work with each other?
+So we're expired to implement a SASS like tool in node.js, but simply clone SASS on node.js is not our goal. There are something can be done to make the SASS like tool more interesting:
+* Can the CSS syntax keep intact so people with some CSS and Javascript knowledge can understand it?
 * The tool has to be implemented in node.js and as light-weight as possible.
 * Can it be more flexible and powerful than SASS?
 
+Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties as a whole is not that different from a Javascript object. If we can use Javascript objects to manage CSS properties, we have a powerful tool to harness big CSS files. What is more, coServ has an unique feature to generate CSS files using an EJS-like template engine. By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS...
 
+## JASS vs SASS
+We'll use examples from the sass-lang web site and see how JASS can achieve the same thing (or maybe more).
+
+### Variables
+Below is how variables are used in SASS:
+
+    $font-stack:    Helvetica, sans-serif
+    $primary-color: #333
+
+    body
+      font: 100% $font-stack
+      color: $primary-color
+
+In Jass, you can do it this way:
