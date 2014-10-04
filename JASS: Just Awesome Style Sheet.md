@@ -6,11 +6,11 @@ That said, SASS could feel foreign to node.js developers. The SASS source file h
 ## JASS To The Rescue
 The adaption rate of node.js has been fascinating. Within a few years since node's debut, almost every software feature have been implemented in various node.js modules. It's a bit surprised to know in the node.js garden there is not something like SASS yet.
 
-So we're expired to implement a SASS like tool in node.js (hey, how can we have not such thing in node?), but simply clone SASS on node.js is not our goal. We want to build something more interesting:
+So we're expired to implement a SASS like tool in node.js (hey, how can we have not such a thing in node?), but simply clone SASS on node.js is not our goal. There are some areas we can improve:
 
 * Keep the CSS syntax intact so most CSS/Javascript developers can understand it right away.
 * The tool has to be implemented in node.js and it needs to be as light-weight as possible.
-* Can it be more flexible and powerful than SASS?
+* Is possible, make it more flexible and powerful than SASS.
 
 Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties bundled in a CSS rule is not that different from a Javascript object. If we can use Javascript objects to represent CSS properties, we have a powerful tool to harness CSS. What is more, **coServ** allows you to embed Javascript code in CSS (using a syntax similar to the EJS template). By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
 
