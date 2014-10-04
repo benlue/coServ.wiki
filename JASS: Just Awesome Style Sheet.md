@@ -133,7 +133,7 @@ With SASS, a CSS rule can inherit properties from the other CSS rules like the f
           padding: 10px
           color: #333
 
-      .success
+    .success
           @extend .message
           border-color: green
 
@@ -147,15 +147,24 @@ If we want to be exact, it's the CSS properties instead of the whole CSS rule be
       };
     %>
 
-   .message { <%= jass.p(msgProp); %> }
-   .success {
-       <%= jass.p(msgProp); %>
-       border-color: green;
-   }
+    .message { <%= jass.p(msgProp); %> }
+    .success {
+         <%= jass.p(msgProp); %>
+         border-color: green;
+    }
 
 
 ### Operator
-Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just use operators, you have whole lot to play with.
+Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just operators, you have whole lot to play with.
+
+## Make Things Tidier
+The $ sign is equivalent to _jass_. So you can simply do:
+
+    <%= $.p(cssProp) %>
+
+It's the same as:
+
+    <%= jass.p(cssProp) %>
 
 ## How To Use JASS
 Starting from coServ 0.9.0, JASS becomes one of the basic features of coServ. There are no installation or setup needed. So just try and play, and see how you can put CSS under control with JASS.
