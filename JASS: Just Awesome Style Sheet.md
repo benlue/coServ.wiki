@@ -1,14 +1,15 @@
 ## SASS Is Awesome, but What If I'm Not A Ruby Guy
-Rails has been quite popular among web developers because of its many useful features. One of the many interesting features appealing even to non-Ruby developers is the well known SASS language. SASS is especially useful when you have to deal with really large CSS setup.
+Rails has been quite popular among web developers recently. One of its many features appealing even to non-Ruby developers is the CSS management tool called SASS. SASS is especially useful when you have to deal with really large CSS setup.
 
-That said, SASS feels foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails as the web platform you'll have to use tools like Grunt to make this compiling thing easier.
+That said, SASS could feel foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails as the web platform you'll have to use tools like Grunt to make this compiling thing easier.
 
 ## JASS To The Rescue
-The adaption rate of node.js has been fascinating. Within a few years since node's debut, almost every software feature have been implemented in various node.js modules. It's a bit surprised to know the node.js garden does not have something like SASS yet.
+The adaption rate of node.js has been fascinating. Within a few years since node's debut, almost every software feature have been implemented in various node.js modules. It's a bit surprised to know in the node.js garden there is not something like SASS yet.
 
-So we're expired to implement a SASS like tool in node.js, but simply clone SASS on node.js is not our goal. There are something can be done to make the SASS like tool more interesting:
+So we're expired to implement a SASS like tool in node.js (hey, how can we have not such thing in node?), but simply clone SASS on node.js is not our goal. We want to build something more interesting:
+
 * Can the CSS syntax keep intact so people with some CSS and Javascript knowledge can understand it?
-* The tool has to be implemented in node.js and as light-weight as possible.
+* The tool has to be implemented in node.js and it needs to be as light-weight as possible.
 * Can it be more flexible and powerful than SASS?
 
 Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties of a CSS rule is not that different from a Javascript object. If we can use Javascript objects to manage CSS properties, we have a powerful tool to harness big CSS files. What is more, **coServ** has an unique feature to generate CSS files using an EJS-like template engine. By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
