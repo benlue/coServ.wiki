@@ -1,7 +1,7 @@
 ## SASS Is Awesome, but What If I'm Not A Ruby Guy
 Rails has been quite popular among web developers recently. One of its many features appealing even to non-Ruby developers is the CSS management tool called SASS. SASS is especially useful when you have to deal with really large CSS setup.
 
-That said, SASS could feel foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails as the web platform you'll have to use tools like Grunt to make this compiling thing easier.
+That said, SASS could feel foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails you'll have to use tools like Grunt to make this compiling thing less painful.
 
 ## JASS To The Rescue
 The adaption rate of node.js has been fascinating. Within a few years since node's debut, almost every software feature have been implemented in various node.js modules. It's a bit surprised to know in the node.js garden there is not something like SASS yet.
