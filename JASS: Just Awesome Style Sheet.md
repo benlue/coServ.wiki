@@ -72,4 +72,88 @@ It does make multiple CSS rules of the same ancestor selector more readable. Bel
 
 The _jass.r()_ function is used to created CSS rules. In the above example, three rules are created with _rTop_ being the ancestor while both _r_ul_ and _r_li_ are appended to _rTop_ as its decedents. Lastly, we use _rTop.toString()_ to get the CSS output.
 
-At the first glance, it seems the JASS expressions are not as clean as the SASS counterpart. However, the JASS expression give you more power to manipulate CSS rules when you need it.
+At the first glance, it seems the JASS expressions are not as clean as the SASS counterpart. However, the JASS expression give you more power to manipulate CSS rules. For example, you can reuse the _r_ul_ rule.
+
+There are more appealing reasons to favor the JASS expression. Again, in the above example, if _r_ul_ and _r_li_ have some CSS properties in common, those shared properties can be specified in the ancestor rule (_rTOP_) as the following:
+
+    <%
+      var  rTop = jass.r('nav', {margin: 0}),
+           r_ul = jass.r('ul', {'list-style': 'none'}),
+           r_li = jass.r('li', {display: 'inline-block'});
+      rTop.add( [r_ul, r_li] );
+    %>
+    <%= rTop.toString(); %>
+
+Both _r_ul and _r_li_ will have the 'margin: 0' property inherited from the _rTop_ rule.
+
+### Import
+The capability to import CSS files can help us to refactor and organize our CSS art work. Below is how SASS does:
+
+    @import reset
+
+JASS has something similar:
+
+    <% import('reset.css'); %>
+
+### Mixins
+The SASS mixins is a bit like functions. The following example is taken from the [sass-lang](http://sass-lang.com/guide) website:
+
+    =border-radius($radius)
+      -webkit-border-radius: $radius
+      -moz-border-radius:    $radius
+      -ms-border-radius:     $radius
+      border-radius:         $radius
+
+    .box
+      +border-radius(10px)
+
+In JASS, we can use Javascript functions to achieve the same thing:
+
+    <%
+      function borderRadius(radius)  {
+        return  {
+          '-webkit-border-radius': radius,
+          '-moz-border-radius': radius,
+          '-ms-border-radius': radius,
+          'border-radius': radius
+        };
+      };
+    %>
+
+    .box { <%= jass.p( borderRadius('10px') ); %>}
+
+Except for the embedded Javascript code, it's essentially CSS. JASS does not introduce any new construct to change the CSS syntax. If you know CSS, you can read the code.
+
+### Extend
+With SASS, a CSS rule can inherit properties from the other CSS rules like the following:
+
+    .message
+          border: 1px solid #ccc
+          padding: 10px
+          color: #333
+
+      .success
+          @extend .message
+          border-color: green
+
+If we want to be exact, it's the CSS properties instead of the whole CSS rule being inherited (copied). In JASS, we can make that point clear:
+
+    <%
+      var  msgProp = {
+          border: '1px solid #ccc',
+          padding: '10px',
+          color: '#333'
+      };
+    %>
+
+   .message { <%= jass.p(msgProp); %> }
+   .success {
+       <%= jass.p(msgProp); %>
+       border-color: green;
+   }
+
+### Operator
+Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just use operators, you have whole lot to play with.
+
+## How To Use JASS
+Starting from coServ 0.9.0, JASS becomes one of the basic features of coServ. There are no installation or setup needed. So just try and play, and see how you can put CSS under control with JASS.
