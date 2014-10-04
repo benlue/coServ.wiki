@@ -8,7 +8,7 @@ The adaption rate of node.js has been fascinating. Within a few years since node
 
 So we're expired to implement a SASS like tool in node.js (hey, how can we have not such thing in node?), but simply clone SASS on node.js is not our goal. We want to build something more interesting:
 
-* Can the CSS syntax keep intact so people with some CSS and Javascript knowledge can understand it?
+* Keep the CSS syntax intact so most CSS/Javascript developers can understand it right away.
 * The tool has to be implemented in node.js and it needs to be as light-weight as possible.
 * Can it be more flexible and powerful than SASS?
 
