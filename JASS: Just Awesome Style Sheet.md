@@ -47,7 +47,7 @@ Except for Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially C
       <%= jass.p(fontp); %>
     }
 
-jass.p() is a built-in function in coServ. The function can print out a Javascript object in the CSS format (instead of the JSON format).
+_jass.p()_ is a built-in function in coServ. The function can print out a Javascript object in the CSS format (instead of the JSON format).
 
 ### Nesting
 The [sass-lang](http://sass-lang.com/guide) website has something similar to the following:
@@ -137,7 +137,7 @@ With SASS, a CSS rule can inherit properties from the other CSS rules like the f
           @extend .message
           border-color: green
 
-If we want to be exact, it's the CSS properties instead of the whole CSS rule being inherited (copied). In JASS, we can make that point clear:
+If we want to be exact, it's the CSS properties instead of the whole CSS rule being inherited (copied). In JASS, you can make that point clear:
 
     <%
       var  msgProp = {
@@ -152,6 +152,7 @@ If we want to be exact, it's the CSS properties instead of the whole CSS rule be
        <%= jass.p(msgProp); %>
        border-color: green;
    }
+
 
 ### Operator
 Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just use operators, you have whole lot to play with.
