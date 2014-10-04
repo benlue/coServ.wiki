@@ -47,3 +47,27 @@ Except for Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially C
     }
 
 jass.p() is a built-in function in coServ. The function can print out a Javascript object in the CSS format (instead of the JSON format).
+
+### Nesting
+The [sass-lang](http://sass-lang.com/guide) website has something similar to the following:
+
+    nav
+      ul
+        margin: 0
+        padding: 0
+        list-style: none
+
+      li
+        display: inline-block
+
+It does make multiple CSS rules of the same ancestor selector more readable. Below is how JASS deal with the same situation:
+
+    <%
+      var  rTop = jass.r('nav'),
+           r_ul = jass.r('ul', {margin: 0, padding: 0, 'list-style': 'none'}),
+           r_li = jass.r('li', {display: 'inline-block'});
+      rTop.add( [r_ul, r_li] );
+    %>
+    <%= rTop.toString(); %>
+
+The jass.r() function is used to created CSS rules. In the above example, three rules are created with rTop being the ancestor while both r_ul and r_li are appended to rTop as its decedents. Lastly, we use _rTop.toString()_ to get the CSS output.
