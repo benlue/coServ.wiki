@@ -4,7 +4,7 @@ Rails has been quite popular among web developers recently. One of its many feat
 That said, SASS could feel foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails you'll have to use tools like Grunt to make this compiling thing less painful.
 
 ## JASS To The Rescue
-The adaption rate of node.js has been fascinating. Within a few years since node's debut, almost every software feature have been implemented in various node.js modules. It's a bit surprised to know in the node.js garden there is not something like SASS yet.
+The adaption rate of node.js has been fascinating. Within a few years since node's debut, numerous software features have been implemented in various node.js modules. It's a bit surprised to know in the node.js garden there is not something like SASS yet.
 
 So we're expired to implement a SASS like tool in node.js (hey, how can we have not such a thing in node?), but simply clone SASS on node.js is not our goal. There are some areas we can improve:
 
