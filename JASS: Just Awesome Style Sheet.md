@@ -70,4 +70,6 @@ It does make multiple CSS rules of the same ancestor selector more readable. Bel
     %>
     <%= rTop.toString(); %>
 
-The jass.r() function is used to created CSS rules. In the above example, three rules are created with rTop being the ancestor while both r_ul and r_li are appended to rTop as its decedents. Lastly, we use _rTop.toString()_ to get the CSS output.
+The _jass.r()_ function is used to created CSS rules. In the above example, three rules are created with _rTop_ being the ancestor while both _r_ul_ and _r_li_ are appended to _rTop_ as its decedents. Lastly, we use _rTop.toString()_ to get the CSS output.
+
+At the first glance, it seems the JASS expressions are not as clean as the SASS counterpart. However, the JASS expression give you more power to manipulate CSS rules when you need it.
