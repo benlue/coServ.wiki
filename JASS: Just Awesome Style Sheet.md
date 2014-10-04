@@ -155,7 +155,7 @@ If we want to be exact, it's the CSS properties instead of the whole CSS rule be
 
 
 ### Operator
-Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just operators, you have whole lot to play with.
+Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just operators, you have whole lot more to play with.
 
 ## Make Things Tidier
 The $ sign is equivalent to _jass_. So you can simply do:
