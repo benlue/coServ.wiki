@@ -12,7 +12,7 @@ So we're expired to implement a SASS like tool in node.js (hey, how can we have 
 * The tool has to be implemented in node.js and it needs to be as light-weight as possible.
 * Can it be more flexible and powerful than SASS?
 
-Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties of a CSS rule is not that different from a Javascript object. If we can use Javascript objects to manage CSS properties, we have a powerful tool to harness big CSS files. What is more, **coServ** has an unique feature to generate CSS files using an EJS-like template engine. By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
+Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties bundled in a CSS rule is not that different from a Javascript object. If we can use Javascript objects to represent CSS properties, we have a powerful tool to harness CSS. What is more, **coServ** allows you to embed Javascript code in CSS (using a syntax similar to the EJS template). By combing these two, we'll have a very powerful CSS management tool. To have some fun with it, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
 
 ## JASS vs SASS
 We'll use examples from the sass-lang web site and see how JASS can achieve the same thing (or maybe more).
