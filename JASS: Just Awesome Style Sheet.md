@@ -123,7 +123,7 @@ In JASS, we can use Javascript functions to achieve the same thing:
 
     .box { <%= jass.p( borderRadius('10px') ); %>}
 
-Except for the embedded Javascript code, it's essentially CSS. JASS does not introduce any new construct to change the CSS syntax. If you know CSS, you can read the code.
+Except for the embedded Javascript code, it's essentially CSS. JASS does not introduce any new construct to change the CSS syntax. If you know CSS and Javascript, you can read the code.
 
 ### Extend
 With SASS, a CSS rule can inherit properties from the other CSS rules like the following:
