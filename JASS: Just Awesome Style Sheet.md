@@ -1,24 +1,24 @@
 ## SASS Is Awesome, but What If I'm Not A Ruby Guy
-Rails has been quite popular among web developers recently. One of its many features appealing even to non-Ruby developers is the CSS management tool called SASS. SASS is especially useful when you have to deal with really large CSS setup.
+Rails has been quite popular among web developers recently. One of Rails' many features appealing even to non-Ruby developers is its CSS pre-processor called SASS. SASS is especially useful when you have to deal with really large CSS setup.
 
-That said, SASS could feel foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails you'll have to use tools like Grunt to make this compiling thing less painful.
+Given that, SASS is quite foreign to node.js developers. The SASS source file has to be compiled on Rails and if you're not using Rails you may want to use tools like Grunt to make this compiling thing less painful.
 
 ## JASS To The Rescue
-The adaption rate of node.js has been fascinating. Within a few years since node's debut, numerous software features have been implemented in various node.js modules. It's a bit surprised to know in the node.js garden there is not something like SASS yet.
+The adaption rate of node.js has been fascinating. Within a few years since node's debut, numerous software features have been implemented in various node.js modules. As a result, it's a bit surprised to know in node's kingdom there is not something like SASS yet.
 
-So we're inspired to implement a SASS like tool in node.js (hey, how can we have not such a thing in node?), but simply clone SASS on node.js is not our goal. There are some areas we want to improve:
+So we're inspired to implement a SASS like tool in node (hey, how can we have not such a thing in node?), but simply clone SASS on node is not our goal. There are some areas we want to improve:
 
 * Keep the CSS syntax intact so most CSS/Javascript developers can understand it right away.
 * The tool has to be implemented in node.js and it needs to be as light-weight as possible.
 * Is possible, make it more flexible and powerful than SASS.
 
-Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties bundled in a CSS rule is not that different from a Javascript object. If we can use Javascript objects to represent CSS properties, we have a powerful tool to harness CSS. What is more, **coServ** allows you to embed Javascript code in CSS (using a syntax similar to the EJS template). By combing these two, we'll have a very powerful CSS management tool. To honor what SASS have achieved, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
+Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties bundled in a CSS rule are not that different from a Javascript object. If we can use Javascript objects to represent CSS properties, we have a powerful tool to harness CSS. What is more, **coServ** (the amazing web framework which supports JASS) allows you to embed Javascript code in CSS (using a syntax similar to EJS). By combing these two, we come up with a very powerful CSS pre-processor. To honor what SASS have achieved, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
 
 ## JASS vs SASS
-We'll use examples from the [sass-lang](http://sass-lang.com/guide) web site and see how JASS can achieve the same thing (or maybe more).
+We'll use examples from the [sass-lang](http://sass-lang.com/guide) web site and see how JASS can achieve the same thing as SASS (or maybe more).
 
 ### Variables
-Below is how variables are used in SASS:
+Below are how variables used in SASS:
 
     $font-stack:    Helvetica, sans-serif
     $primary-color: #333
@@ -39,7 +39,7 @@ In Jass, you can do it this way:
       color: <%= primaryColor %>;
     }
 
-Except for Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially CSS. With the powerful Javascript a hand, we can rewrite the above example in a more intuitive way:
+Except for embedded Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially CSS. With the powerful Javascript a hand, we can further rewrite the above example in a more intuitive way:
 
     <% var  fontp = {font: 'Helvetica, sans-serif', color: '#333'}; %>
 
@@ -47,10 +47,10 @@ Except for Javascript codes (enclosed in &lt;% and %&gt;), JASS is essentially C
       <%= jass.p(fontp); %>
     }
 
-_jass.p()_ is a built-in function in coServ. The function can print out a Javascript object in the CSS format (instead of the JSON format).
+_jass.p()_ is a built-in function in JASS. That function can print out a Javascript object in the CSS format (instead of the JSON format).
 
 ### Nesting
-The [sass-lang](http://sass-lang.com/guide) website has something similar to the following:
+The [sass-lang](http://sass-lang.com/guide) website has something like the following:
 
     nav
       ul
@@ -75,7 +75,7 @@ The _jass.r()_ function is used to created CSS rules. In the above example, thre
 
 At the first glance, it seems the JASS expressions are not as clean as the SASS counterpart. However, the JASS expression give you more power to manipulate CSS rules. For example, you can reuse the _r_ul_ rule.
 
-There are more appealing reasons to favor the JASS expression. Again, in the above example, if _r_ul_ and _r_li_ have some CSS properties in common, those shared properties can be specified in the ancestor rule (_rTOP_) as the following:
+There are more appealing reasons to favor the JASS expression. Let's again take the above example. If _r_ul_ and _r_li_ have some CSS properties in common, those shared properties can be specified in the ancestor rule (_rTOP_) as the following:
 
     <%
       var  rTop = jass.r('nav', {margin: 0}),
@@ -88,7 +88,7 @@ There are more appealing reasons to favor the JASS expression. Again, in the abo
 Both _r_ul and _r_li_ will have the 'margin: 0' property inherited from the _rTop_ rule.
 
 ### Import
-The capability to import CSS files can help us to refactor and organize our CSS art work. Below is how SASS does:
+The capability to import CSS files can help us to refactor and organize our CSS art work. Below is how SASS does that:
 
     @import reset
 
@@ -155,7 +155,7 @@ If we want to be exact, it's the CSS properties instead of the whole CSS rule be
 
 
 ### Operator
-Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just operators, you have whole lot more to play with.
+Because JASS allow developers to embed Javascript code in CSS, developers have the full power of Javascript in hands. Not just operators, you have whole Javascript to play with.
 
 ## Make Things Tidier
 The $ sign is equivalent to _jass_. So you can simply do:
@@ -167,4 +167,4 @@ It's the same as:
     <%= jass.p(cssProp) %>
 
 ## How To Use JASS
-Starting from coServ 0.9.0, JASS becomes one of the basic features of coServ. There are no installation or setup needed. So just try and play, and see how you can put CSS under control with JASS.
+Starting from coServ 0.9.0, JASS becomes one of the basic features of coServ. There are no installation or setup needed. So just try and play, and see how you can put CSS under control using JASS.
