@@ -27,7 +27,7 @@ Below are how variables used in SASS:
       font: 100% $font-stack
       color: $primary-color
 
-In Jass, you can do it this way:
+In JASS, you can do it this way:
 
     <%
     var  fontStack = 'Helvetica, sans-serif',
