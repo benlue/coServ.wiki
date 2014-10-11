@@ -15,7 +15,7 @@ So we're inspired to implement a SASS like tool in node (hey, how can we have no
 Here is the idea. We know CSS rules are composed of selectors and properties, and CSS properties bundled in a CSS rule are not that different from a Javascript object. If we can use Javascript objects to represent CSS properties, we have a powerful tool to harness CSS. What is more, **coServ** (the amazing web framework which supports JASS) allows you to embed Javascript code in CSS (using a syntax similar to EJS). By combing these two, we come up with a very powerful CSS pre-processor. To honor what SASS have achieved, we call this tool JASS (Just Awesome Style Sheet). Below are some comparisons between SASS and JASS.
 
 ## JASS vs SASS
-We'll use examples from the [sass-lang](http://sass-lang.com/guide) web site and see how JASS can achieve the same thing as SASS (or maybe more).
+We'll use examples from the [sass-lang](http://sass-lang.com/guide) web site and see how JASS can achieve the same feature as SASS (or maybe more).
 
 ### Variables
 Below are how variables used in SASS:
