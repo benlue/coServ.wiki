@@ -4,7 +4,7 @@ Welcome to the wonder world of blocks. Let's start with a few highlights:
 * A block is a MVC entity by itself, and a block can be reused in various pages.
 * Blocks can by dynamically embedded or reloaded into a page.
 
-As you getting familiar with coServ, you'll notice the concept of "blocks" is really the corner stone of the coServ architecture. In this article, we'll explore the magic of blocks.
+As you getting familiar with coServ, you'll find out the concept of "blocks" is really the corner stone of the coServ architecture. In this article, we'll explore the magic of blocks.
 
 ## The MVC Pattern
 You can use up to six files to define a block: a node.js module to define its model, three other files (HTML, CSS and a language resource bundle) to define its view, a js file to shape up its controller, and an include file to import CSS/Javascript files required for that block.
