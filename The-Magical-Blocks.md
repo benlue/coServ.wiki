@@ -1,4 +1,4 @@
-Assuming you've read previous articles in the coServ wiki, the following concepts should be no strangers to you:
+Welcome to the wonder world of blocks. Let's start with a few highlights:
 
 * A web page can be composed of regions and blocks.
 * A block is a MVC entity by itself, and a block can be reused in various pages.
@@ -65,7 +65,7 @@ A block can be a static one. In that case, it does not need a content model. If 
 
 If you want to build your own data model, you can write a node.js module to do that. In a block module, you can query DB of your choice (let it be mySQL, MongoDB or Redis) or pull data from other servers. You can have the full power of node.js to do whatever you want to generate contents for a block.
 
-That being said, it's better to start with a simple example to explain how to build our own data model for a block. In most websites, there is a copyright claim in the foot note. The copyright claim may look like the following:
+That being said, it's better to start with a simple example to explain how to build our own data model for a block. For most websites, there is a copyright claim in the foot note. The copyright claim may look like the following:
 
     &copy; 2010 ~ 2014 Foo Inc.
 
