@@ -75,9 +75,9 @@ As you can see, the valid years have to be updated for every new year to come. T
       var  data = {
                thisYear: new Date().getFullYear()
            };
-      return {errCode: 0, 
-              message: ‘ok’, 
-              value: data} );
+      callback( {errCode: 0, 
+                 message: ‘ok’, 
+                 value: data} );
     };
 
 In the HTML template, you can do:
